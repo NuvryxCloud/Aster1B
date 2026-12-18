@@ -22,14 +22,39 @@ Aster1B is currently undergoing foundation training. Its capabilities are still 
 | --- | --- |
 | Model | Aster1B |
 | Developer | Nuvryx Cloud |
-| Architecture | Dense Transformer |
-| Model size | Approximately 1 billion parameters |
+| Architecture | Dense decoder-only Transformer |
+| Model size | 998,344,704 parameters |
 | Training origin | Independently developed and trained from scratch |
 | Primary languages | English and Dutch |
 | Research focus | Authorized reverse engineering, code understanding, and technical analysis |
 | Development stage | Foundation training in progress |
 | Model weights | Private; not currently distributed |
 | API availability | Planned; not yet released |
+
+## Technical specifications
+
+Aster1B is built on a compact, dense decoder-only Transformer architecture. The following specifications describe its current configuration during active development.
+
+| Specification | Aster1B |
+| --- | --- |
+| Architecture | Dense decoder-only Transformer |
+| Parameters | 998,344,704 |
+| Transformer layers | 24 |
+| Hidden dimension | 2,048 |
+| Attention heads | 16 |
+| Key/value (KV) heads | 4 |
+| Attention mechanism | Grouped Query Attention (GQA) |
+| Feedforward dimension | 4,608 |
+| Activation function | SwiGLU |
+| Normalization | RMSNorm |
+| Positional encoding | Rotary Position Embeddings (RoPE) |
+| Vocabulary size | 32,768 tokens |
+| Optimizer | AdamW |
+| Training precision | Mixed precision (BF16/FP32) |
+| Maximum configured input length | 128,000 tokens |
+| Maximum configured output length | 64,000 tokens |
+
+**Context-length note:** These are configured input and output limits, not guarantees of validated long-context accuracy, reliable generation at those lengths, or production API limits. Long-context reliability remains subject to evaluation.
 
 ## Research focus
 
