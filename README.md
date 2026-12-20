@@ -82,9 +82,40 @@ We are developing Aster1B with an emphasis on:
 
 Foundation training is currently in progress. Development includes language understanding, programming concepts, mathematical and logical reasoning, and technical communication.
 
-Public evaluation results will be published when the relevant assessments have been completed and reviewed. Internal training volumes, datasets, checkpoints, and model weights are not disclosed at this stage.
+The interim benchmark snapshot below reports an aggregate training-token count and selected results. Standardized independent evaluation remains pending. Detailed datasets, checkpoints, and model weights remain private.
 
 No claims of parity with other models, benchmark leadership, or production readiness are made at this time.
+
+## Interim benchmark snapshot · checkpoint 118,131
+
+**Research update · 20 December 2026.** Aster1B has processed approximately **9 billion training tokens** and remains in foundation training. The model weights and API are not public. The figures below are an interim snapshot, not a release evaluation.
+
+| Training and benchmark | Aster1B · 118,131 | Gemma 3 1B · base | Llama 3.2 1B · instruct | SmolLM2 1.7B · instruct | Qwen2.5 1.5B · instruct |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Training tokens | ~9 billion processed | 2 trillion | Up to 9 trillion (model family) | 11 trillion before instruct training | Up to 18 trillion (model family) |
+| Approximate ratio to Aster | 1× | 222× | Not established for this size | 1,222× | Not established for this size |
+| HellaSwag | 27.72% | 62.3% | 56.1% | 66.1% | 60.9% |
+| ARC-Easy | 33.88% | 73.0% | — | — | — |
+| ARC-Challenge | 17.41% | 38.4% | 59.4% | — | — |
+| PIQA | 58.32% | 73.8% | 72.3% | 74.4% | 73.2% |
+| WinoGrande | 49.57% | 58.2% | — | — | — |
+| BoolQ | 57.95% | 63.2% | — | — | — |
+| MMLU | 23.32% | — | 49.3% | — | — |
+| MMLU-Pro | 0.008% | — | 12.7% | 19.3% | 24.2% |
+| GSM8K | 0.38% | — | 26.8% | 48.2% | 42.8% |
+| BBH | 0% | 28.4% | 27.6% | 32.2% | 35.3% |
+| IFEval | 12.94% | — | 53.5% | 56.7% | 47.4% |
+| HumanEval | 0.61% | — | — | — | — |
+| MBPP | 0% | — | — | — | — |
+| SQuAD-NL · F1 | 31.60% | — | — | — | — |
+| RULER 4K · local subset | 79.60% | — | — | — | — |
+| Aster internal technical functions · four architectures | 153/325 | — | — | — | — |
+
+**How to read this table.** Aster scores come from our internal checkpoint 118,131 evaluation. External scores are reported by the respective model developers or cards; prompts, shot settings, scoring, model variants, and test subsets may differ. These figures are context, **not an apples-to-apples ranking**. The family-wide token figures for Llama and Qwen are not verified per-size training counts; no precise multiple is inferred from them. Training tokens are not a measure of capability by themselves. Aster's RULER result uses a local 500-question 4K subset, and its technical test is internal; no external model result is available on these exact tests. An em dash means no comparable figure is included, not a zero score.
+
+The snapshot shows progress in some areas, particularly local short-context retrieval, but substantial gaps remain in mathematics, code generation, instruction following, and generalization to unknown functions. We will publish further checkpoints and evaluation details as they are validated.
+
+External model documentation: [Gemma 3 1B](https://huggingface.co/google/gemma-3-1b-pt) · [Llama 3.2 1B Instruct](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct) · [SmolLM2 1.7B Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct) · [Qwen2.5 1.5B Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct).
 
 ## Development roadmap
 
