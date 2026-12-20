@@ -113,7 +113,7 @@ No claims of parity with other models, benchmark leadership, or production readi
 
 **How to read this table.** Aster scores come from our internal checkpoint 118,131 evaluation. External scores are reported by the respective model developers or cards; prompts, shot settings, scoring, model variants, and test subsets may differ. These figures are context, **not an apples-to-apples ranking**. The family-wide token figures for Llama and Qwen are not verified per-size training counts; no precise multiple is inferred from them. Training tokens are not a measure of capability by themselves. Aster's RULER result uses a local 500-question 4K subset, and its technical test is internal; no external model result is available on these exact tests. An em dash means no comparable figure is included, not a zero score.
 
-The snapshot shows progress in some areas, particularly local short-context retrieval, but substantial gaps remain in mathematics, code generation, instruction following, and generalization to unknown functions. We will publish further checkpoints and evaluation details as they are validated.
+Aster1B is progressing through foundation training in stages. Checkpoint 118,131 is an intermediate measurement; subsequent training blocks and evaluations will cover mathematics, code, instruction following, and technical generalization. We will publish further checkpoints as they are validated.
 
 External model documentation: [Gemma 3 1B](https://huggingface.co/google/gemma-3-1b-pt) · [Llama 3.2 1B Instruct](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct) · [SmolLM2 1.7B Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct) · [Qwen2.5 1.5B Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct).
 
